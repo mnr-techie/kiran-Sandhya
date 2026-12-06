@@ -1,52 +1,52 @@
 {
   "couple": {
-    "groomName": "Kishore",
-    "brideName": "Sahithi",
-    "tagline": "Two souls, one heart, forever bound in love",
-    "hashtag": "#KishoreWedsSahithi",
+    "groomName": "Kiran Kumar Reddy",
+    "brideName": "Kavya Reddy",
+    "tagline": "Together with our families, we invite you to celebrate our wedding",
+    "hashtag": "#KavyaWedsKiran",
     "backgroundImage": "header_5.jpg",
     "groomAvator": "Kishore_2.JPG",
     "brideAvator": "sahithi.jpg"
   },
   "families": {
     "groom": {
-      "fatherName": "Sri Avanigadda Siva Naga Malleswara Rao",
-      "motherName": "Smt. Ramadevi"
+      "fatherName": "Sri K. Veera Mohan Reddy",
+      "motherName": "Smt. K. Narayanamma"
     },
     "bride": {
-      "fatherName": "Sri Nagulavancha Thyagaraju",
-      "motherName": "Smt. Jaya Venkata Radhika"
+      "fatherName": "Sri R. Rangareddy",
+      "motherName": "Smt. R. Padmavathamma"
     }
   },
-  "weddingDate": "2026-11-22T20:48:00+05:30",
+  "weddingDate": "2026-12-12T08:28:00+05:30",
   "events": [
     {
       "name": "Wedding Ceremony",
       "emoji": "💍",
-      "date": "November 22, 2026",
-      "time": "08:48 PM",
-      "description": "The sacred union — witness the divine moment as Kishore and Sahithi begin their eternal journey together.",
-      "venue": "Bandlamudi Gardens \"Vedika\"",
-      "address": "Amaravathi Road, Guntur, Andhra Pradesh 522002",
-      "googleMapsUrl": "https://maps.app.goo.gl/ucbfCQ4Q5QpQQYMo7"
+      "date": "December 12, 2026",
+      "time": "08:28 AM",
+      "description": "With the blessings of our families, join us as Kavya and Kiran begin their journey together.",
+      "venue": "Chamundi Function Hall",
+      "address": "Near Market Yard, Nandikotkur, Nandyal District, Andhra Pradesh",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chamundi+Function+Hall+Nandikotkur"
     },
     {
-      "name": "Reception",
-      "emoji": "🎉",
-      "date": "November 24, 2026",
-      "time": "12:00 PM onwards",
-      "description": "Join us for a grand afternoon lunch, dance, and celebrations as we welcome the newlyweds.",
-      "venue": "A.S.R. Function Hall",
-      "address": "Aswaraopalem Main Road, Avanigadda, Andhra Pradesh 521121",
-      "googleMapsUrl": "https://maps.app.goo.gl/nhCfdHvvB3dbPsW2A"
+      "name": "Pre-wedding Celebrations",
+      "emoji": "🌸",
+      "date": "December 11, 2026",
+      "time": "Details to be confirmed",
+      "description": "We warmly invite you to join our family for the pre-wedding celebrations.",
+      "venue": "Chamundi Function Hall",
+      "address": "Market Yard Road, Nandikotkur, Nandyal District, Andhra Pradesh",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chamundi+Function+Hall+Nandikotkur"
     }
   ],
   "backgoundMusic": "bgm.mp3",
   "youtubeLink": "",
   "youtubeLiveUrl": "",
   "footer": {
-    "message": "We would be honoured by your presence on our special day.",
-    "contactPhone": "+91 81792 18589",
+    "message": "Your presence and blessings will make our celebration even more special.",
+    "contactPhone": "7799462778 / 9515529733",
     "contactEmail": ""
   }
 }
